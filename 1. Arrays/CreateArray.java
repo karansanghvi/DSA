@@ -11,5 +11,9 @@ public class CreateArray {
         intArray[2] = 3;
 
         System.out.println(Arrays.toString(intArray));
+
+        // All together 
+        String sArray[] = {"a", "b", "c"};
+        System.out.println(Arrays.toString(sArray));
     }
 }
